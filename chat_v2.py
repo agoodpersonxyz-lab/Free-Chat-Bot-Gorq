@@ -1,7 +1,7 @@
 import streamlit as st
 from groq import Groq
 
-st.title("Free Groq Chatbot")
+st.title("Free xyz Chatbot")
 
 # 1. Initialize chat history
 if "messages" not in st.session_state:
